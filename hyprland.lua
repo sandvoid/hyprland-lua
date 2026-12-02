@@ -244,7 +244,7 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("thunar"))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))  -- dwindle only
-hl.bind(mainMod .. " + J", hl.dsp.layout("swapsplit"))  -- dwindle only
+hl.bind(mainMod .. " + B", hl.dsp.layout("swapsplit"))  -- dwindle only
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("systemctl poweroff"))
 hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("reboot"))
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("hyprlock & sleep 2; systemctl suspend"))
