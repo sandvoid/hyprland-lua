@@ -261,6 +261,25 @@ hl.bind(mainMod .. " + Q", hl.dsp.window.kill())
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd("foot"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("firefox"))
 
+
+hl.bind(mainMod .." + T", function()
+    local layout = hl.get_config("general.layout")
+
+    if layout == "dwindle" then
+        hl.config({
+            general = {
+                layout = "master"
+            }
+        })
+    else
+        hl.config({
+            general = {
+                layout = "dwindle"
+            }
+        })
+    end
+end)
+
 -- Resize active window 
 
 hl.bind(mainMod .. " + CTRL + H",
