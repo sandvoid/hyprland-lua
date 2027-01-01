@@ -262,7 +262,9 @@ hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd("foot"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("firefox"))
 
 
-hl.bind(mainMod .." + T", function()
+
+
+hl.bind(mainMod .. " + T", function()
     local layout = hl.get_config("general.layout")
 
     if layout == "dwindle" then
@@ -271,6 +273,14 @@ hl.bind(mainMod .." + T", function()
                 layout = "master"
             }
         })
+
+    elseif layout == "master" then
+        hl.config({
+            general = {
+                layout = "scrolling"
+            }
+        })
+
     else
         hl.config({
             general = {
