@@ -17,7 +17,7 @@ hl.monitor({
 -- Set programs that you use
 local terminal = "foot"
 local fileManager = "ranger"
---local menu = "hyprlauncher"
+local menu = "rofi"
 
 -------------------
 ---- AUTOSTART ----
@@ -260,6 +260,9 @@ hl.bind(mainMod .. " + down",  hl.dsp.focus({ direction = "down" }))
 hl.bind(mainMod .. " + Q", hl.dsp.window.kill())
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd("foot"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("firefox"))
+
+hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("rofi -show drun"))
+hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd("cliphist list | rofi -dmenu | cliphist decode | wl-copy"))
 
 -- DWINDLE
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))
