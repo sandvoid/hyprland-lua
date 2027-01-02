@@ -29,7 +29,7 @@ local fileManager = "ranger"
 -- Or execute your favorite apps at launch like this:
 
 hl.on("hyprland.start", function () 
---    hl.exec_cmd("nm-applet")
+      hl.exec_cmd("wl-paste --watch cliphist store")
       hl.exec_cmd("waybar & hyprpaper")
    end)
 
