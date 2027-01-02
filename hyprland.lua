@@ -261,8 +261,17 @@ hl.bind(mainMod .. " + Q", hl.dsp.window.kill())
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd("foot"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("firefox"))
 
+-- DWINDLE
+hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))
+hl.bind(mainMod .. " + B", hl.dsp.layout("swapsplit"))
 
+-- MASTER
+hl.bind(mainMod .. " + SHIFT + J", hl.dsp.layout("focusmaster"))
+hl.bind(mainMod .. " + SHIFT + B", hl.dsp.layout("swapwithmaster"))
 
+-- SCROLLING
+hl.bind(mainMod .. " + K", hl.dsp.focus({ direction = "left" }))
+hl.bind(mainMod .. " + L", hl.dsp.focus({ direction = "right" }))
 
 hl.bind(mainMod .. " + T", function()
     local layout = hl.get_config("general.layout")
