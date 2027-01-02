@@ -262,7 +262,7 @@ hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd("foot"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("firefox"))
 
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("rofi -show drun"))
-hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd("cliphist list | rofi -dmenu | cliphist decode | wl-copy && sleep 0.2 && wtype -M ctrl -M shift -k v"))"))
+hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd("cliphist list | rofi -dmenu | cliphist decode | wl-copy && sleep 0.2 && wtype -M ctrl -M shift -k v"))
 
 -- DWINDLE
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))
